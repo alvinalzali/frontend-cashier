@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  reactStrictMode: false,
+  images: { unoptimized: true },
+  basePath: "/matdash-nextjs",
+  assetPrefix: "/matdash-nextjs",
+  output: 'export',
+  trailingSlash: true
 };
 
 export default nextConfig;
